@@ -20,7 +20,11 @@ with open('scaler.pkl', 'rb') as file:
 
 
 ## streamlit app
+<<<<<<< HEAD:ANN_Classification/app.py
 st.title('ANN-Classification-Customer-Churn-Prediction')
+=======
+st.title('Customer Churn PRediction')
+>>>>>>> bbf675e85f18ed6377ab96376dde52197d0bf836:annclassification/app.py
 
 # User input
 geography = st.selectbox('Geography', onehot_encoder_geo.categories_[0])
